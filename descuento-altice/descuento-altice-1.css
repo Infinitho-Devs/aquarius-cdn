@@ -1,0 +1,88 @@
+/* ---- DESCUENTO ALTICE: aviso y casilla del codigo en el carrito (vip/estilo.css la esconde) ---- */
+html.fd-carrito .paco-brsv .paco-brsv-form{display:block!important}
+html.fd-carrito .paco-brsv .paco-brsv-card{display:none!important}
+html.fd-carrito .paco-brsv{background-image:linear-gradient(140deg,rgba(223,186,83,.85) 0%,rgba(0,158,114,.65) 48%,rgba(223,186,83,.25) 100%)!important}
+html.fd-carrito .paco-brsv-inner{background-image:radial-gradient(130% 150% at 100% 0%,rgba(0,158,114,.32) 0%,rgba(0,158,114,0) 58%),linear-gradient(160deg,#06251a 0%,#01150b 65%,#010a06 100%)!important}
+html.fd-carrito .paco-brsv-input{font-family:Consolas,"Courier New",monospace!important;font-weight:700!important;letter-spacing:2px!important;text-transform:uppercase}
+html.fd-carrito .paco-brsv-input::placeholder{font-family:"Montserrat",Arial,sans-serif;letter-spacing:0;text-transform:none;font-weight:600}
+html.fd-carrito .paco-brsv.fd-resalta{animation:fd-resalta 1.2s ease 2}
+@keyframes fd-resalta{0%,100%{box-shadow:none}50%{box-shadow:0 0 0 5px rgba(246,197,96,.5)}}
+html.fd-carrito .paco-brsv-head.fd-con-logo{display:flex!important;align-items:center!important;gap:22px!important}
+.fd-logo{flex:0 0 auto;display:flex;align-items:center;gap:18px;padding:0 22px 0 0;border-right:1px solid rgba(255,255,255,.16)}
+.fd-logo img{display:block;width:auto;height:84px;max-width:none}
+.fd-logo img.fd-visa{height:30px}
+@media (max-width:640px){html.fd-carrito .paco-brsv-head.fd-con-logo{flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:14px!important}.fd-logo{order:0;padding:0;border-right:0;gap:12px}.fd-logo img{height:52px}.fd-logo img.fd-visa{height:20px}html.fd-carrito .paco-brsv-head.fd-con-logo .paco-brsv-off{order:1;position:static!important;margin:0 0 0 auto!important}html.fd-carrito .paco-brsv-head.fd-con-logo .paco-brsv-headtxt{order:2;flex:1 1 100%!important;min-width:0}}
+
+/* ---- DESCUENTO ALTICE: popup del carrito (prefijo fd-) ---- */
+html.fd-abierto,html.fd-abierto body{overflow:hidden!important}
+.fd-velo{position:fixed;inset:0;z-index:2147483500;display:flex;align-items:flex-start;justify-content:center;box-sizing:border-box;padding:24px 16px;overflow-y:auto;-webkit-overflow-scrolling:touch;background:rgba(0,12,6,.8);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility 0s linear .28s}
+.fd-velo.fd-ver{opacity:1;visibility:visible;transition:opacity .28s ease}
+.fd-velo *{box-sizing:border-box}
+.fd-ticket{position:relative;width:100%;max-width:448px;margin:auto;text-align:left;font-family:"Montserrat",Arial,Helvetica,sans-serif;color:#fff;filter:drop-shadow(0 28px 50px rgba(0,0,0,.65));transform:translateY(18px) scale(.97);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.fd-velo.fd-ver .fd-ticket{transform:none}
+.fd-arriba{position:relative;overflow:hidden;padding:24px 24px 22px;border:1.5px solid rgba(223,186,83,.55);border-bottom:0;border-radius:22px 22px 0 0;background-color:#0b6b2a;background-image:repeating-radial-gradient(circle at 100% 0%,rgba(0,0,0,0) 0 15px,rgba(0,0,0,.17) 15px 30px),linear-gradient(155deg,#17a646 0%,#0b7a30 48%,#064a1d 100%)}
+.fd-arriba::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(180deg,rgba(6,74,29,0) 0%,rgba(4,52,20,.55) 100%);pointer-events:none}
+.fd-arriba>*{position:relative;z-index:1}
+.fd-cerrar{position:absolute!important;top:12px;right:12px;z-index:3!important;width:36px;height:36px;margin:0;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.28);color:#fff;font:400 24px/36px Arial,sans-serif;text-align:center;cursor:pointer;transition:background .2s ease,transform .2s ease}
+.fd-cerrar:hover{background:rgba(0,0,0,.5);transform:rotate(90deg)}
+.fd-marca{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;padding-right:44px}
+.fd-marca img{display:block;height:56px;width:auto;flex:0 0 auto}
+.fd-marca img.fd-visa{height:22px}
+.fd-marca i{display:block;width:1px;align-self:stretch;background:rgba(255,255,255,.28)}
+.fd-kicker{display:inline-flex;align-items:center;gap:8px;padding:5px 11px 4px;border-radius:999px;background:rgba(0,0,0,.3);border:1px solid rgba(255,233,168,.35);font-size:10px;line-height:1.2;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:#FFE9A8}
+.fd-titulo{display:block;margin:16px 0 0!important;padding:.16em 0 0!important;border:0!important;font-family:var(--fpx-display,'Bebas Neue',sans-serif)!important;font-weight:400!important;font-size:clamp(42px,11.5vw,52px)!important;line-height:.9!important;letter-spacing:.02em!important;text-transform:uppercase!important;color:#fff!important;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.fd-titulo span{display:block;margin-top:.12em;font-size:.6em;line-height:.98;letter-spacing:.03em;color:#FFD86B!important}
+.fd-con-sello .fd-titulo{padding-right:104px!important}
+.fd-sub{margin:12px 0 0!important;padding:0!important;font-size:14.5px!important;line-height:1.5!important;font-weight:600;color:rgba(255,255,255,.92)!important}
+.fd-sub b{color:#FFE9A8;font-weight:800}
+.fd-sello{position:absolute!important;top:96px;right:20px;width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#06251a;background-color:#DFBA53;background-image:radial-gradient(circle at 32% 28%,#fbe7a6 0%,#DFBA53 55%,#b8923a 100%);clip-path:polygon(50% 0%,59.6% 14.3%,75% 6.7%,76.2% 23.8%,93.3% 25%,85.7% 40.4%,100% 50%,85.7% 59.6%,93.3% 75%,76.2% 76.2%,75% 93.3%,59.6% 85.7%,50% 100%,40.4% 85.7%,25% 93.3%,23.8% 76.2%,6.7% 75%,14.3% 59.6%,0% 50%,14.3% 40.4%,6.7% 25%,23.8% 23.8%,25% 6.7%,40.4% 14.3%);transform:rotate(-10deg);animation:fd-sello 3s ease-in-out infinite}
+.fd-sello::before{content:"";position:absolute;inset:15px;border-radius:50%;border:1.5px dashed rgba(6,37,26,.45)}
+.fd-sello b{font-family:var(--fpx-display,'Bebas Neue',sans-serif);font-weight:400;font-size:34px;line-height:.9;letter-spacing:.5px}
+.fd-sello small{font-size:9px;font-weight:800;letter-spacing:2px;margin-top:2px}
+@keyframes fd-sello{0%,100%{transform:rotate(-10deg) scale(1)}50%{transform:rotate(-6deg) scale(1.05)}}
+.fd-corte{position:relative;height:28px;background:#03190d;-webkit-mask:radial-gradient(circle 14px at 0 50%,#0000 96%,#000 100%) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,#0000 96%,#000 100%) right/51% 100% no-repeat;mask:radial-gradient(circle 14px at 0 50%,#0000 96%,#000 100%) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,#0000 96%,#000 100%) right/51% 100% no-repeat}
+.fd-corte::before{content:"";position:absolute;left:24px;right:24px;top:50%;height:2px;margin-top:-1px;background-image:linear-gradient(90deg,rgba(223,186,83,.6) 0 9px,transparent 9px 16px);background-size:16px 2px;background-repeat:repeat-x}
+.fd-abajo{padding:4px 24px 22px;border:1.5px solid rgba(223,186,83,.3);border-top:0;border-radius:0 0 22px 22px;background:linear-gradient(180deg,#03190d 0%,#01120a 60%,#010a06 100%)}
+.fd-pasos{list-style:none!important;counter-reset:fdp;margin:0 0 18px!important;padding:0!important}
+.fd-pasos li{position:relative;list-style:none!important;counter-increment:fdp;margin:0 0 10px!important;padding:2px 0 0 36px!important;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.84)}
+.fd-pasos li::before{content:counter(fdp)!important;position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(223,186,83,.6);background:rgba(223,186,83,.12);color:#DFBA53;font-size:11.5px;font-weight:800;line-height:21px;text-align:center}
+.fd-pasos b{color:#fff;font-weight:800}
+.fd-acciones{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.fd-btn{position:relative;overflow:hidden;isolation:isolate;display:flex!important;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;margin:0;padding:15px 18px 13px;border:0;border-radius:14px;background:linear-gradient(135deg,#FFE9A8 0%,#F6C560 46%,#D99E32 100%);color:#1a1204!important;text-decoration:none!important;text-align:center;font-family:var(--fpx-display,'Bebas Neue',sans-serif);font-size:22px;line-height:1;letter-spacing:2px;text-transform:uppercase;box-shadow:0 14px 30px rgba(246,197,96,.32),inset 0 1px 0 rgba(255,255,255,.65);cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.fd-btn::after{content:"";position:absolute;top:0;left:-60%;width:36%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:fd-brillo 3.4s ease-in-out infinite;pointer-events:none}
+@keyframes fd-brillo{0%,58%{left:-60%}100%{left:135%}}
+.fd-btn:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 18px 38px rgba(246,197,96,.45),inset 0 1px 0 rgba(255,255,255,.7)}
+.fd-luego{-webkit-appearance:none;appearance:none;align-self:center;margin:2px 0 0;padding:8px 14px;border:0;background:transparent;color:rgba(255,255,255,.6);font:700 12px/1.2 "Montserrat",Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.fd-luego:hover{color:#fff}
+.fd-legal{margin:14px 0 0!important;padding:12px 0 0!important;border-top:1px solid rgba(255,255,255,.08);font-size:10.5px!important;line-height:1.5!important;color:rgba(255,255,255,.45)!important;text-align:center}
+@media (max-width:420px){
+.fd-velo{padding:14px 10px}
+.fd-arriba{padding:20px 18px 18px}
+.fd-abajo{padding:4px 18px 18px}
+.fd-marca img{height:46px}
+.fd-marca img.fd-visa{height:18px}
+.fd-marca{gap:10px}
+.fd-kicker{white-space:nowrap;font-size:9px;letter-spacing:1.5px;padding:5px 9px 4px}
+.fd-sello{top:84px;right:14px;width:80px;height:80px}
+.fd-sello b{font-size:28px}
+.fd-con-sello .fd-titulo{padding-right:84px!important}
+.fd-btn{font-size:19px;letter-spacing:1.5px}
+}
+
+/* ---- DESCUENTO ALTICE: recuadro del cupon en el mapa (el estilo base ya lo pone vip/estilo.css) ---- */
+#SeatmapCoupon.fd-cupon #SeatmapCouponLabel,#SeatmapCoupon.fd-envuelto #CouponMessage{display:none!important}
+#SeatmapCoupon .fd-cupon__cab{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:0 0 3px}
+#SeatmapCoupon .fd-cupon__logo{display:block;height:34px;width:auto;margin:0 4px 0 0}
+#SeatmapCoupon .fd-cupon__logo.fd-visa{height:14px;margin:0 6px 0 2px}
+#SeatmapCoupon .fd-cupon__tit{font-family:var(--fpx-display,'Bebas Neue',sans-serif);font-size:24px;line-height:1.05;letter-spacing:1px;color:#fff;padding-top:.12em}
+#SeatmapCoupon .fd-cupon__chip{display:inline-block;padding:4px 9px 3px;border-radius:5px;background:linear-gradient(135deg,#FFE9A8 0%,#F6C560 50%,#D99E32 100%);color:#150f02;font-family:var(--fpx-display,'Bebas Neue',sans-serif);font-size:13.5px;line-height:1;letter-spacing:1.3px;text-transform:uppercase}
+#SeatmapCoupon .fd-cupon__sub{margin:0 0 11px;font-family:"Montserrat",Arial,sans-serif;font-size:12.5px;line-height:1.45;font-weight:600;color:rgba(255,255,255,.72)}
+#SeatmapCoupon .fd-cupon__sub b{color:#6ee7b7;font-weight:800}
+#SeatmapCoupon .fd-cupon__estado{display:none;margin:11px 0 0;font-family:"Montserrat",Arial,sans-serif;font-size:13px;line-height:1.45;font-weight:700}
+#SeatmapCoupon .fd-cupon__estado.fd-ok{display:block;color:#4ade80}
+#SeatmapCoupon .fd-cupon__estado.fd-mal{display:block;color:#ff9b9b}
+#SeatmapCoupon .fd-cupon__estado.fd-espera{display:block;color:rgba(255,255,255,.75)}
+#SeatmapCoupon .fd-cupon__estado.fd-info{display:block;color:#FFE9A8}
+#SeatmapCoupon .fd-cupon__estado b{color:#fff}
+#SeatmapCoupon.fd-cupon.fd-activo{border-color:rgba(74,222,128,.65)!important;box-shadow:0 0 0 1px rgba(74,222,128,.3),0 12px 28px rgba(0,0,0,.4)!important}
+@media (prefers-reduced-motion:reduce){.fd-sello,.fd-btn::after,html.fd-carrito .paco-brsv.fd-resalta{animation:none!important}.fd-ticket,.fd-velo{transition:none!important}}
